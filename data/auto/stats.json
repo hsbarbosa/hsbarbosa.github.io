@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T16:21:34.465924+00:00",
+  "updated": "2026-11-29T15:17:12.023258+00:00",
   "source": "semantic-scholar+orcid+openalex-fallback",
   "author": {
     "name": "Hugo Barbosa",
@@ -10,9 +10,9 @@
   "stats": {
     "paperCount": 39,
     "hIndex": 14,
-    "citationCount": 2448,
+    "citationCount": 2452,
     "i10Index": 17,
-    "influentialCitationCount": 75
+    "influentialCitationCount": 76
   },
   "publications": [
     {
@@ -131,8 +131,8 @@
       "venue": "Nature Human Behaviour",
       "doiValue": "10.1038/s41562-023-01660-3",
       "doiUrl": "https://doi.org/10.1038/s41562-023-01660-3",
-      "citationCount": 89,
-      "abstract": null
+      "citationCount": 72,
+      "abstract": "Socio-economic constructs and urban topology are crucial drivers of human mobility patterns. During the coronavirus disease 2019 pandemic, these patterns were reshaped in their components: the spatial dimension represented by the daily travelled distance, and the temporal dimension expressed as the synchronization time of commuting routines. Here, leveraging location-based data from de-identified mobile phone users, we observed that, during lockdowns restrictions, the decrease of spatial mobility is interwoven with the emergence of asynchronous mobility dynamics. The lifting of restriction in urban mobility allowed a faster recovery of the spatial dimension compared with the temporal one. Moreover, the recovery in mobility was different depending on urbanization levels and economic stratification. In rural and low-income areas, the spatial mobility dimension suffered a more considerable disruption when compared with urbanized and high-income areas. In contrast, the temporal dimension was more affected in urbanized and high-income areas than in rural and low-income areas. Studying human mobility during the coronavirus disease 2019 pandemic, the authors observe asynchronous temporal dynamics of people\u2019s movements and compare this with spatial mobility changes."
     },
     {
       "year": "2023",
@@ -257,24 +257,6 @@
     },
     {
       "year": "2022",
-      "title": "Dynamic predictability and activity-location contexts in human mobility",
-      "authors": [
-        "Poudyal, B.",
-        "Pacheco, D.",
-        "Oliveira, M.",
-        "Chen, Z.",
-        "Barbosa, H.S.",
-        "Menezes, R.",
-        "Ghoshal, G."
-      ],
-      "venue": "arXiv",
-      "doiValue": "10.48550/arXiv.2201.01376",
-      "doiUrl": "https://doi.org/10.48550/arXiv.2201.01376",
-      "citationCount": 9,
-      "abstract": null
-    },
-    {
-      "year": "2022",
       "title": "Reply to: On the difficulty of achieving differential privacy in practice: user-level guarantees in aggregate location data",
       "authors": [
         "Bassolas, A.",
@@ -297,6 +279,24 @@
       "doiUrl": "https://doi.org/10.1038/s41467-021-27567-z",
       "citationCount": 7,
       "abstract": null
+    },
+    {
+      "year": "2022",
+      "title": "Dynamic predictability and activity-location contexts in human mobility",
+      "authors": [
+        "Poudyal, B.",
+        "Pacheco, D.",
+        "Oliveira, M.",
+        "Chen, Z.",
+        "Barbosa, H.S.",
+        "Menezes, R.",
+        "Ghoshal, G."
+      ],
+      "venue": "arXiv",
+      "doiValue": "10.48550/arXiv.2201.01376",
+      "doiUrl": "https://doi.org/10.48550/arXiv.2201.01376",
+      "citationCount": 4,
+      "abstract": null
     }
   ],
   "topPublications": [
@@ -318,7 +318,7 @@
       "venue": "Physics Reports",
       "doiValue": "10.1016/j.physrep.2018.01.001",
       "doiUrl": "https://doi.org/10.1016/j.physrep.2018.01.001",
-      "citationCount": 1324,
+      "citationCount": 1328,
       "abstract": null
     },
     {
