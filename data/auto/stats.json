@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:25:19.145204+00:00",
+  "updated": "2026-12-07T18:47:55.706719+00:00",
   "source": "semantic-scholar+orcid+openalex-fallback",
   "author": {
     "name": "Hugo Barbosa",
@@ -10,9 +10,9 @@
   "stats": {
     "paperCount": 41,
     "hIndex": 15,
-    "citationCount": 2583,
+    "citationCount": 2590,
     "i10Index": 19,
-    "influentialCitationCount": 76
+    "influentialCitationCount": 77
   },
   "publications": [
     {
@@ -233,7 +233,7 @@
       "venue": "PLoS ONE",
       "doiValue": "10.1371/journal.pone.0260874",
       "doiUrl": "https://doi.org/10.1371/journal.pone.0260874",
-      "citationCount": 58,
+      "citationCount": 59,
       "abstract": null
     },
     {
@@ -295,8 +295,8 @@
       "venue": "Nature Communications",
       "doiValue": "10.1038/s41467-021-27567-z",
       "doiUrl": "https://doi.org/10.1038/s41467-021-27567-z",
-      "citationCount": 7,
-      "abstract": null
+      "citationCount": 5,
+      "abstract": "I n the work developed in Bassolas et al. 1"
     }
   ],
   "topPublications": [
@@ -318,7 +318,7 @@
       "venue": "Physics Reports",
       "doiValue": "10.1016/j.physrep.2018.01.001",
       "doiUrl": "https://doi.org/10.1016/j.physrep.2018.01.001",
-      "citationCount": 1341,
+      "citationCount": 1345,
       "abstract": null
     },
     {
@@ -394,7 +394,7 @@
       "venue": "Nature Communications",
       "doiValue": "10.1038/s41467-017-02374-7",
       "doiUrl": "https://doi.org/10.1038/s41467-017-02374-7",
-      "citationCount": 109,
+      "citationCount": 110,
       "abstract": "The city is a complex system that evolves through its inherent social and economic interactions. Mediating the movements of people and resources, urban street networks offer a spatial footprint of these activities. Of particular interest is the interplay between street structure and its functional usage. Here, we study the shape of 472,040 spatiotemporally optimized travel routes in the 92 most populated cities in the world, finding that their collective morphology exhibits a directional bias influenced by the attractive (or repulsive) forces resulting from congestion, accessibility, and travel demand. To capture this, we develop a simple geometric measure, inness, that maps this force field. In particular, cities with common inness patterns cluster together in groups that are correlated with their putative stage of urban development as measured by a series of socio-economic and infrastructural indicators, suggesting a strong connection between urban development, increasing physical connectivity, and diversity of road hierarchies."
     }
   ]
