@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:05:11.647805+00:00",
+  "updated": "2026-12-15T00:58:46.474569+00:00",
   "source": "semantic-scholar+orcid+openalex-fallback",
   "author": {
     "name": "Hugo Barbosa",
@@ -10,7 +10,7 @@
   "stats": {
     "paperCount": 41,
     "hIndex": 15,
-    "citationCount": 2584,
+    "citationCount": 2589,
     "i10Index": 20,
     "influentialCitationCount": 77
   },
@@ -54,8 +54,8 @@
       "venue": "Environment and Planning B: Urban Analytics and City Science",
       "doiValue": "10.1177/23998083231219294",
       "doiUrl": "https://doi.org/10.1177/23998083231219294",
-      "citationCount": 26,
-      "abstract": "Segregation is a highly nuanced concept that researchers have worked to define and measure over the past several decades. Conventional approaches tend to estimate segregation based on residential patterns. However, the residential dimension does not fully comprise individuals\u2019 interactions with their environment and, consequently, can misrepresent individuals\u2019 lived experiences. To address this gap, we analyse how segregation extends to other dimensions of the urban life. We accomplish this by using the Index of Concentration at the Extremes (ICE) to measure socioeconomic segregation at amenities and on public transit lines. Moreover, we consider the pivotal role that transport plays in democratising access to opportunities. Using transport networks, amenity visitations, and census data, we leverage agent-based models to approximate socioeconomic composition at amenities and on transit lines. Consequently, we can estimate socioeconomic segregation within the United States, for various aspects of urban life. We find that neighbourhoods that are segregated in the residential domain tend to exhibit similar levels of segregation in amenity visitation patterns and transit usage, albeit to a lesser extent. Moreover, we discover that low-income neighbourhoods experience a greater decrease from residential to amenity segregation, than their high-income segregated counterparts, highlighting how mobility can be used as a tool for overcoming residential inequalities, given the proper infrastructure. We identify inequalities embedded into transit service, which impose constraints on residents from segregated areas, limiting the neighbourhoods that they can access within an hour to areas that are similarly disadvantaged. By exploring socioeconomic segregation from a transit perspective, we underscore the importance of conceptualising experiential segregation, while also highlighting how transport systems can contribute to a cycle of disadvantage."
+      "citationCount": 29,
+      "abstract": null
     },
     {
       "year": "2024",
@@ -131,7 +131,7 @@
       "venue": "Nature Human Behaviour",
       "doiValue": "10.1038/s41562-023-01660-3",
       "doiUrl": "https://doi.org/10.1038/s41562-023-01660-3",
-      "citationCount": 95,
+      "citationCount": 94,
       "abstract": null
     },
     {
@@ -205,6 +205,23 @@
     },
     {
       "year": "2022",
+      "title": "COVID-19 is linked to changes in the time\u2013space dimension of human mobility",
+      "authors": [
+        "Santana, C.",
+        "Botta, F.",
+        "Barbosa, H.",
+        "Privitera, F.",
+        "Menezes, R.",
+        "Clemente, R.D."
+      ],
+      "venue": "arXiv",
+      "doiValue": "10.48550/arxiv.2201.06527",
+      "doiUrl": "https://doi.org/10.48550/arxiv.2201.06527",
+      "citationCount": 94,
+      "abstract": null
+    },
+    {
+      "year": "2022",
       "title": "Differences in the spatial landscape of urban mobility: Gender and socioeconomic perspectives",
       "authors": [
         "Macedo, M.",
@@ -240,24 +257,6 @@
     },
     {
       "year": "2022",
-      "title": "Dynamic predictability and activity-location contexts in human mobility",
-      "authors": [
-        "Poudyal, B.",
-        "Pacheco, D.",
-        "Oliveira, M.",
-        "Chen, Z.",
-        "Barbosa, H.S.",
-        "Menezes, R.",
-        "Ghoshal, G."
-      ],
-      "venue": "arXiv",
-      "doiValue": "10.48550/arXiv.2201.01376",
-      "doiUrl": "https://doi.org/10.48550/arXiv.2201.01376",
-      "citationCount": 12,
-      "abstract": null
-    },
-    {
-      "year": "2022",
       "title": "Reply to: On the difficulty of achieving differential privacy in practice: user-level guarantees in aggregate location data",
       "authors": [
         "Bassolas, A.",
@@ -283,19 +282,20 @@
     },
     {
       "year": "2022",
-      "title": "COVID-19 is linked to changes in the time\u2013space dimension of human mobility",
+      "title": "Dynamic predictability and activity-location contexts in human mobility",
       "authors": [
-        "Santana, C.",
-        "Botta, F.",
-        "Barbosa, H.",
-        "Privitera, F.",
+        "Poudyal, B.",
+        "Pacheco, D.",
+        "Oliveira, M.",
+        "Chen, Z.",
+        "Barbosa, H.S.",
         "Menezes, R.",
-        "Clemente, R.D."
+        "Ghoshal, G."
       ],
       "venue": "arXiv",
-      "doiValue": "10.48550/arxiv.2201.06527",
-      "doiUrl": "https://doi.org/10.48550/arxiv.2201.06527",
-      "citationCount": 5,
+      "doiValue": "10.48550/arXiv.2201.01376",
+      "doiUrl": "https://doi.org/10.48550/arXiv.2201.01376",
+      "citationCount": 4,
       "abstract": null
     }
   ],
@@ -318,7 +318,7 @@
       "venue": "Physics Reports",
       "doiValue": "10.1016/j.physrep.2018.01.001",
       "doiUrl": "https://doi.org/10.1016/j.physrep.2018.01.001",
-      "citationCount": 1340,
+      "citationCount": 1345,
       "abstract": null
     },
     {
