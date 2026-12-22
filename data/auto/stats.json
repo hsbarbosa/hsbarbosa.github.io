@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:40:46.693394+00:00",
+  "updated": "2026-12-22T13:41:58.715100+00:00",
   "source": "semantic-scholar+orcid+openalex-fallback",
   "author": {
     "name": "Hugo Barbosa",
@@ -8,9 +8,9 @@
     "openAlexAuthorId": "A5068497573"
   },
   "stats": {
-    "paperCount": 41,
+    "paperCount": 42,
     "hIndex": 15,
-    "citationCount": 2622,
+    "citationCount": 2629,
     "i10Index": 20,
     "influentialCitationCount": 78
   },
@@ -72,7 +72,7 @@
       "venue": "Royal Society Open Science",
       "doiValue": "10.1098/rsos.240115",
       "doiUrl": "https://doi.org/10.1098/rsos.240115",
-      "citationCount": 12,
+      "citationCount": 13,
       "abstract": null
     },
     {
@@ -131,7 +131,7 @@
       "venue": "Nature Human Behaviour",
       "doiValue": "10.1038/s41562-023-01660-3",
       "doiUrl": "https://doi.org/10.1038/s41562-023-01660-3",
-      "citationCount": 95,
+      "citationCount": 96,
       "abstract": null
     },
     {
@@ -217,7 +217,7 @@
       "venue": "arXiv",
       "doiValue": "10.48550/arxiv.2201.06527",
       "doiUrl": "https://doi.org/10.48550/arxiv.2201.06527",
-      "citationCount": 95,
+      "citationCount": 96,
       "abstract": null
     },
     {
@@ -257,24 +257,6 @@
     },
     {
       "year": "2022",
-      "title": "Dynamic predictability and activity-location contexts in human mobility",
-      "authors": [
-        "Poudyal, B.",
-        "Pacheco, D.",
-        "Oliveira, M.",
-        "Chen, Z.",
-        "Barbosa, H.S.",
-        "Menezes, R.",
-        "Ghoshal, G."
-      ],
-      "venue": "arXiv",
-      "doiValue": "10.48550/arXiv.2201.01376",
-      "doiUrl": "https://doi.org/10.48550/arXiv.2201.01376",
-      "citationCount": 12,
-      "abstract": null
-    },
-    {
-      "year": "2022",
       "title": "Reply to: On the difficulty of achieving differential privacy in practice: user-level guarantees in aggregate location data",
       "authors": [
         "Bassolas, A.",
@@ -297,6 +279,24 @@
       "doiUrl": "https://doi.org/10.1038/s41467-021-27567-z",
       "citationCount": 6,
       "abstract": null
+    },
+    {
+      "year": "2022",
+      "title": "Dynamic predictability and activity-location contexts in human mobility",
+      "authors": [
+        "Poudyal, B.",
+        "Pacheco, D.",
+        "Oliveira, M.",
+        "Chen, Z.",
+        "Barbosa, H.S.",
+        "Menezes, R.",
+        "Ghoshal, G."
+      ],
+      "venue": "arXiv",
+      "doiValue": "10.48550/arXiv.2201.01376",
+      "doiUrl": "https://doi.org/10.48550/arXiv.2201.01376",
+      "citationCount": 4,
+      "abstract": null
     }
   ],
   "topPublications": [
@@ -318,7 +318,7 @@
       "venue": "Physics Reports",
       "doiValue": "10.1016/j.physrep.2018.01.001",
       "doiUrl": "https://doi.org/10.1016/j.physrep.2018.01.001",
-      "citationCount": 1362,
+      "citationCount": 1366,
       "abstract": null
     },
     {
