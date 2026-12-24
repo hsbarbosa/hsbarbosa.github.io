@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:41:58.715100+00:00",
+  "updated": "2026-12-24T13:30:15.599641+00:00",
   "source": "semantic-scholar+orcid+openalex-fallback",
   "author": {
     "name": "Hugo Barbosa",
@@ -8,9 +8,9 @@
     "openAlexAuthorId": "A5068497573"
   },
   "stats": {
-    "paperCount": 42,
+    "paperCount": 48,
     "hIndex": 15,
-    "citationCount": 2629,
+    "citationCount": 2636,
     "i10Index": 20,
     "influentialCitationCount": 78
   },
@@ -257,6 +257,24 @@
     },
     {
       "year": "2022",
+      "title": "Dynamic predictability and activity-location contexts in human mobility",
+      "authors": [
+        "Poudyal, B.",
+        "Pacheco, D.",
+        "Oliveira, M.",
+        "Chen, Z.",
+        "Barbosa, H.S.",
+        "Menezes, R.",
+        "Ghoshal, G."
+      ],
+      "venue": "arXiv",
+      "doiValue": "10.48550/arXiv.2201.01376",
+      "doiUrl": "https://doi.org/10.48550/arXiv.2201.01376",
+      "citationCount": 13,
+      "abstract": null
+    },
+    {
+      "year": "2022",
       "title": "Reply to: On the difficulty of achieving differential privacy in practice: user-level guarantees in aggregate location data",
       "authors": [
         "Bassolas, A.",
@@ -279,24 +297,6 @@
       "doiUrl": "https://doi.org/10.1038/s41467-021-27567-z",
       "citationCount": 6,
       "abstract": null
-    },
-    {
-      "year": "2022",
-      "title": "Dynamic predictability and activity-location contexts in human mobility",
-      "authors": [
-        "Poudyal, B.",
-        "Pacheco, D.",
-        "Oliveira, M.",
-        "Chen, Z.",
-        "Barbosa, H.S.",
-        "Menezes, R.",
-        "Ghoshal, G."
-      ],
-      "venue": "arXiv",
-      "doiValue": "10.48550/arXiv.2201.01376",
-      "doiUrl": "https://doi.org/10.48550/arXiv.2201.01376",
-      "citationCount": 4,
-      "abstract": null
     }
   ],
   "topPublications": [
@@ -318,7 +318,7 @@
       "venue": "Physics Reports",
       "doiValue": "10.1016/j.physrep.2018.01.001",
       "doiUrl": "https://doi.org/10.1016/j.physrep.2018.01.001",
-      "citationCount": 1366,
+      "citationCount": 1368,
       "abstract": null
     },
     {
@@ -343,7 +343,7 @@
       "venue": "Nature Communications",
       "doiValue": "10.1038/s41467-019-12809-y",
       "doiUrl": "https://doi.org/10.1038/s41467-019-12809-y",
-      "citationCount": 250,
+      "citationCount": 251,
       "abstract": "The recent trend of rapid urbanization makes it imperative to understand urban characteristics such as infrastructure, population distribution, jobs, and services that play a key role in urban livability and sustainability. A healthy debate exists on what constitutes optimal structure regarding livability in cities, interpolating, for instance, between mono- and poly-centric organization. Here anonymous and aggregated flows generated from three hundred million users, opted-in to Location History, are used to extract global Intra-urban trips. We develop a metric that allows us to classify cities and to establish a connection between mobility organization and key urban indicators. We demonstrate that cities with strong hierarchical mobility structure display an extensive use of public transport, higher levels of walkability, lower pollutant emissions per capita and better health indicators. Our framework outperforms previous metrics, is highly scalable and can be deployed with little cost, even in areas without resources for traditional data collection."
     },
     {
