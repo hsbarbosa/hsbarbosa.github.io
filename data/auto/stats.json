@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:44:10.011511+00:00",
+  "updated": "2027-01-01T14:42:51.510110+00:00",
   "source": "semantic-scholar+orcid+openalex-fallback",
   "author": {
     "name": "Hugo Barbosa",
@@ -8,9 +8,9 @@
     "openAlexAuthorId": "A5068497573"
   },
   "stats": {
-    "paperCount": 48,
+    "paperCount": 47,
     "hIndex": 15,
-    "citationCount": 2653,
+    "citationCount": 2662,
     "i10Index": 20,
     "influentialCitationCount": 77
   },
@@ -131,7 +131,7 @@
       "venue": "Nature Human Behaviour",
       "doiValue": "10.1038/s41562-023-01660-3",
       "doiUrl": "https://doi.org/10.1038/s41562-023-01660-3",
-      "citationCount": 96,
+      "citationCount": 97,
       "abstract": null
     },
     {
@@ -202,101 +202,6 @@
       "doiUrl": "http://www.scopus.com/inward/record.url?eid=2-s2.0-85165638107&partnerID=MN8TOARS",
       "citationCount": null,
       "abstract": null
-    },
-    {
-      "year": "2022",
-      "title": "COVID-19 is linked to changes in the time\u2013space dimension of human mobility",
-      "authors": [
-        "Santana, C.",
-        "Botta, F.",
-        "Barbosa, H.",
-        "Privitera, F.",
-        "Menezes, R.",
-        "Clemente, R.D."
-      ],
-      "venue": "arXiv",
-      "doiValue": "10.48550/arxiv.2201.06527",
-      "doiUrl": "https://doi.org/10.48550/arxiv.2201.06527",
-      "citationCount": 96,
-      "abstract": null
-    },
-    {
-      "year": "2022",
-      "title": "Differences in the spatial landscape of urban mobility: Gender and socioeconomic perspectives",
-      "authors": [
-        "Macedo, M.",
-        "Lotero, L.",
-        "Cardillo, A.",
-        "Menezes, R.",
-        "Barbosa, H."
-      ],
-      "venue": "PLoS ONE",
-      "doiValue": "10.1371/journal.pone.0260874",
-      "doiUrl": "https://doi.org/10.1371/journal.pone.0260874",
-      "citationCount": 62,
-      "abstract": null
-    },
-    {
-      "year": "2022",
-      "title": "Connecting intercity mobility with urban welfare",
-      "authors": [
-        "Mimar, S.",
-        "Soriano-Pa\u00f1os, D.",
-        "Kirkley, A.",
-        "Barbosa, H.",
-        "Sadilek, A.",
-        "Arenas, A.",
-        "G\u00f3mez-Garde\u00f1es, J.",
-        "Ghoshal, G."
-      ],
-      "venue": "PNAS Nexus",
-      "doiValue": "10.1093/pnasnexus/pgac178",
-      "doiUrl": "https://doi.org/10.1093/pnasnexus/pgac178",
-      "citationCount": 28,
-      "abstract": null
-    },
-    {
-      "year": "2022",
-      "title": "Dynamic predictability and activity-location contexts in human mobility",
-      "authors": [
-        "Poudyal, B.",
-        "Pacheco, D.",
-        "Oliveira, M.",
-        "Chen, Z.",
-        "Barbosa, H.S.",
-        "Menezes, R.",
-        "Ghoshal, G."
-      ],
-      "venue": "arXiv",
-      "doiValue": "10.48550/arXiv.2201.01376",
-      "doiUrl": "https://doi.org/10.48550/arXiv.2201.01376",
-      "citationCount": 13,
-      "abstract": null
-    },
-    {
-      "year": "2022",
-      "title": "Reply to: On the difficulty of achieving differential privacy in practice: user-level guarantees in aggregate location data",
-      "authors": [
-        "Bassolas, A.",
-        "Barbosa-Filho, H.",
-        "Dickinson, B.",
-        "Dotiwalla, X.",
-        "Eastham, P.",
-        "Gallotti, R.",
-        "Ghoshal, G.",
-        "Gipson, B.",
-        "Hazarie, S.A.",
-        "Kautz, H.",
-        "Kucuktunc, O.",
-        "Lieber, A.",
-        "Sadilek, A.",
-        "Ramasco, J.J."
-      ],
-      "venue": "Nature Communications",
-      "doiValue": "10.1038/s41467-021-27567-z",
-      "doiUrl": "https://doi.org/10.1038/s41467-021-27567-z",
-      "citationCount": 5,
-      "abstract": "I n the work developed in Bassolas et al. 1"
     }
   ],
   "topPublications": [
@@ -318,7 +223,7 @@
       "venue": "Physics Reports",
       "doiValue": "10.1016/j.physrep.2018.01.001",
       "doiUrl": "https://doi.org/10.1016/j.physrep.2018.01.001",
-      "citationCount": 1375,
+      "citationCount": 1379,
       "abstract": null
     },
     {
@@ -358,7 +263,7 @@
       "venue": "Nature Communications",
       "doiValue": "10.1038/s41467-018-04978-z",
       "doiUrl": "https://doi.org/10.1038/s41467-018-04978-z",
-      "citationCount": 231,
+      "citationCount": 232,
       "abstract": "The betweenness centrality, a path-based global measure of flow, is a static predictor of congestion and load on networks. Here we demonstrate that its statistical distribution is invariant for planar networks, that are used to model many infrastructural and biological systems. Empirical analysis of street networks from 97 cities worldwide, along with simulations of random planar graph models, indicates the observed invariance to be a consequence of a bimodal regime consisting of an underlying tree structure for high betweenness nodes, and a low betweenness regime corresponding to loops providing local path alternatives. Furthermore, the high betweenness nodes display a non-trivial spatial clustering with increasing spatial correlation as a function of the edge-density. Our results suggest that the spatial distribution of betweenness is a more accurate discriminator than its statistics for comparing static congestion patterns and its evolution across cities as demonstrated by analyzing 200 years of street data for Paris."
     },
     {
@@ -394,7 +299,7 @@
       "venue": "Nature Communications",
       "doiValue": "10.1038/s41467-017-02374-7",
       "doiUrl": "https://doi.org/10.1038/s41467-017-02374-7",
-      "citationCount": 107,
+      "citationCount": 108,
       "abstract": "The city is a complex system that evolves through its inherent social and economic interactions. Mediating the movements of people and resources, urban street networks offer a spatial footprint of these activities. Of particular interest is the interplay between street structure and its functional usage. Here, we study the shape of 472,040 spatiotemporally optimized travel routes in the 92 most populated cities in the world, finding that their collective morphology exhibits a directional bias influenced by the attractive (or repulsive) forces resulting from congestion, accessibility, and travel demand. To capture this, we develop a simple geometric measure, inness, that maps this force field. In particular, cities with common inness patterns cluster together in groups that are correlated with their putative stage of urban development as measured by a series of socio-economic and infrastructural indicators, suggesting a strong connection between urban development, increasing physical connectivity, and diversity of road hierarchies."
     }
   ]
